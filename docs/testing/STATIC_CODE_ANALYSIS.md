@@ -6,7 +6,7 @@ We use [ESLint](https://eslint.org/) as the primary linting tool, and it's impor
 defined ruleset in the configuration.
 
 Set up the ESLint plugin corresponding to the IDE/Code editor you are using. For more
-information, follow the instructions [here](./DEVELOPER.md#setting-up-development-tools).
+information, follow the instructions [here](../SET_UP_DEV_ENVIRONMENT.md#setting-up-development-tools).
 
 Always keep an eye out for the inline warnings and errors given out by the plugin.
 

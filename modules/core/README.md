@@ -72,5 +72,5 @@ Please declare the following paths inside the `tsconfig.json` of your applicatio
 
 ## License
 
-Licenses this source under the Apache License, Version 2.0 ([LICENSE](LICENSE)), You may not use this file except in compliance with the License.
+Licenses this source under the Apache License, Version 2.0 ([LICENSE](../../LICENSE)), You may not use this file except in compliance with the License.
 
